@@ -1,0 +1,58 @@
+[
+  {
+    "nome": "Lucas Henrique Silva",
+    "cpf": "458.712.369-41",
+    "cep": "80210-000",
+    "nascimento": "1998-05-15",
+    "rua": "Rua Professor João Cândido de Oliveira",
+    "numero": "245",
+    "bairro": "Vila Izabel",
+    "cidade": "Curitiba",
+    "uf": "PR",
+    "email": "lucas.henrique@email.com",
+    "celular": "(41) 98765-4321",
+    "senha": "Lucas@2025"
+  },
+  {
+    "nome": "Ana Beatriz Costa",
+    "cpf": "387.459.612-78",
+    "cep": "80610-010",
+    "nascimento": "2000-11-22",
+    "rua": "Avenida Batel",
+    "numero": "1458",
+    "bairro": "Batel",
+    "cidade": "Curitiba",
+    "uf": "PR",
+    "email": "ana.beatriz.costa@email.com",
+    "celular": "(41) 99123-4567",
+    "senha": "ANABANANA"
+  },
+  {
+    "nome": "Rafael Mendes Oliveira",
+    "cpf": "672.981.345-09",
+    "cep": "81230-050",
+    "nascimento": "1995-08-10",
+    "rua": "Rua Desembargador Motta",
+    "numero": "872",
+    "bairro": "Mercês",
+    "cidade": "Curitiba",
+    "uf": "PR",
+    "email": "rafael.mendes@email.com",
+    "celular": "(41) 98456-7890",
+    "senha": "Rafael123!"
+  },
+  {
+    "nome": "Ana  Banana",
+    "cpf": "387.459.612-67",
+    "cep": "80610-010",
+    "nascimento": "2000-11-22",
+    "rua": "Avenida Batel",
+    "numero": "1458",
+    "bairro": "Batel",
+    "cidade": "Curitiba",
+    "uf": "PR",
+    "email": "ana.beatriz.costa@email.com",
+    "celular": "(41) 99123-4567",
+    "senha": "ANABANANA"
+  }
+]
